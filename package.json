@@ -1,5 +1,5 @@
 {
-  "name": "gitstats",
+  "name": "@avinashchby/gitstats",
   "version": "0.1.0",
   "description": "Beautiful git repository analytics in the terminal",
   "license": "MIT",
